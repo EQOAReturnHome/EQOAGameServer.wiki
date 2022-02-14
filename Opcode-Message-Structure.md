@@ -1,0 +1,1 @@
+Located here will be EQOA Game Message Opcode structures
