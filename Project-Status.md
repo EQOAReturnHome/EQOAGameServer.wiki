@@ -38,18 +38,20 @@ or have issues. |
 | **Server Selection:** Ability to choose a desired server.      | ➕      | |
 | **Transition to Character Selection:** Seamless transfer to the character screen. | ➕      | |
 | **Character Listing:** Displays existing characters on the account. | ➕      | |
-
 ---
 
 ## Character Creation Functionality
+This section details the current status of character creation for each race and its associated class combinations.
 
 ### Generic Character Creation Tasks
-| **Character Stat Assignment:** Stat Allocations that player chooses in new character creation persists once in game.      | ➕      | |
-| **Character Name Duplication Prevention:** Throws an error message if player tries to use a name that's already taken.      | ➕      | |
-| **Character Name Banned Words Prevention:** Name entry doesn't allow submission of names with banned words in it.      | ➖      | |
-| **Character Name Random Generation:** Random Name Generation works      | ➕      | |
-| **Character Feature Selection:** Player is able to select character features that persist once in game      | ➕      | |
-
+| Feature                                                         | Status | Notes |
+| :-------------------------------------------------------------- | :----- | :---- |
+| **Character Stat Assignment:** Stat Allocations that player chooses in new character creation persists once in game. | ➕      |       |
+| **Character Name Duplication Prevention:** Throws an error message if player tries to use a name that's already taken. | ➕      |       |
+| **Character Name Banned Words Prevention:** Name entry doesn't allow submission of names with banned words in it. | ➖      |       |
+| **Character Name Random Generation:** Random Name Generation works | ➕      |       |
+| **Character Feature Selection:** Player is able to select character features that persist once in game | ➕      |       |
+---
 
 This section details the current status of character creation for each race and its associated class combinations.
 
