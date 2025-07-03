@@ -27,7 +27,7 @@ or have issues. |
 | **Patch & Progress:** Retrieves latest update notes and transitions to server login. | ➕      | |
 | **Account Creation:** Users can successfully create new accounts.     | ➕      | |
 | **Login:** Existing accounts can log into the emulator.          | ➕      | |
-
+| **"MoTD Note:** When the player progresses the the screen to "Play" they are greeted with the message of the day.          | ➕      | |
 ---
 
 ## Server & Character Management
@@ -42,6 +42,14 @@ or have issues. |
 ---
 
 ## Character Creation Functionality
+
+### Generic Character Creation Tasks
+| **Character Stat Assignment:** Stat Allocations that player chooses in new character creation persists once in game.      | ➕      | |
+| **Character Name Duplication Prevention:** Throws an error message if player tries to use a name that's already taken.      | ➕      | |
+| **Character Name Banned Words Prevention:** Name entry doesn't allow submission of names with banned words in it.      | ➖      | |
+| **Character Name Random Generation:** Random Name Generation works      | ➕      | |
+| **Character Feature Selection:** Player is able to select character features that persist once in game      | ➕      | |
+
 
 This section details the current status of character creation for each race and its associated class combinations.
 
@@ -174,3 +182,6 @@ This section details the current status of character creation for each race and 
 | Shadowknight | ➕      |
 | Shaman      | ➕      |
 | Warrior     | ➕      |
+
+### Character Deletion Functionality
+| **Delete existing character:** Player is able to delete an existing character from their account.      | ➕      | |
