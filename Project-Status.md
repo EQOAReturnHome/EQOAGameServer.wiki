@@ -49,7 +49,7 @@ This section details the current status of character creation for each race and 
 
 | Class   | Status |
 | :------ | :----- |
-| Rogue   | ➕      |
+| Rogue   | ➕     |
 | Shaman  | ➕      |
 | Warrior | ➕      |
 
