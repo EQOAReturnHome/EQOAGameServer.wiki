@@ -186,4 +186,6 @@ This section details the current status of character creation for each race and 
 | Warrior     | ➕      |
 
 ### Character Deletion Functionality
+| Feature                                                         | Status | Notes |
+| :-------------------------------------------------------------- | :----- | :---- |
 | **Delete existing character:** Player is able to delete an existing character from their account.      | ➕      | |
