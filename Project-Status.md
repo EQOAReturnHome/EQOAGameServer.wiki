@@ -222,6 +222,7 @@ This section details the current status of character creation for each race and 
 | Feature | Status | Notes |
 | :------ | :----- | :---- |
 |         | ➖      |       |
+| OnDamageDelt() | ➖ | PRoc damage on damage delt  |
 
 ##### Spellbook
 
